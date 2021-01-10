@@ -9,11 +9,11 @@ Boring museum visits were yesterday!
 
 # Roles within the team
 
-Michal Zak ([michalrzak](https://github.com/michalrzak)) -   
-David Riley ([rileydavid](https://github.com/rileydavid)) -  
-Samuel Sulovsky ([memoriesadrift](https://github.com/memoriesadrift)) -   
-Marat Dussaliyev ([zaker1998](https://github.com/zaker1998)) -  
-Max Bosak ([IMerlin1009I](https://github.com/IMerlin1009I)) -  
+Michal Zak ([michalrzak](https://github.com/michalrzak)) - HTML/CSS development  
+David Riley ([rileydavid](https://github.com/rileydavid)) - Content of Website  
+Samuel Sulovsky ([memoriesadrift](https://github.com/memoriesadrift)) - Graphic designer  
+Marat Dussaliyev ([zaker1998](https://github.com/zaker1998)) - HTML/CSS development  
+Max Bosak ([IMerlin1009I](https://github.com/IMerlin1009I)) - Wiki & Github managment   
 
 # Our Kanban (Project board)
 
