@@ -19,5 +19,8 @@ Max Bosak ([IMerlin1009I](https://github.com/IMerlin1009I)) -
 
 We started with a 'basic Kanban' template and renamed 'In progress' into 'Doing'.
 
+**Online Version**
+<code><pre> https://theschnitzler.github.io/ </code></pre>
+
 
 
