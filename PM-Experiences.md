@@ -13,4 +13,4 @@ It was more of a support. When somebody was not sure what to do, he could always
 ***
 > Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?  
 
-To be completely honest our team did not use the project wiki much (since we all created the project together, everybody knew the basic information about our project). The Kanban board along with the issue definition was however used alot by our team. Every time a team member, started work on something, he created a new Issue and managed its status on the Kanban board. This helped everyone know what is currently being worked on and what still needs doing.
+To be completely honest our team did not use the project wiki much (since we all created the project together, everybody knew the basic information about the project). The Kanban board along with the issue definition was however used alot by our team. Every time a team member, started work on something, he created a new Issue and managed its status on the Kanban board. This helped everyone know what is currently being worked on and what still needs doing.
